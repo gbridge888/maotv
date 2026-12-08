@@ -22,7 +22,7 @@
 },
 {
       "key": "Doubana",
-      "name": "🐮【更新日期:20260614】🐮",
+      "name": "🐮【更新日期:20261208】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "searchable": 0,
@@ -92,6 +92,33 @@
             "changeable": 0
 },
 {
+            "key": "WexAiGuLu",
+            "name": "💥咕噜┃秒播💥",
+            "type": 3,
+            "api": "csp_WexAiGuLuGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+},
+{
+            "key": "WexAiYueYue",
+            "name": "💥闪电┃秒播💥",
+            "type": 3,
+            "api": "csp_WexAiYueYueGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+},
+{
+            "key": "WexAiWenCai",
+            "name": "💥文才┃秒播💥",
+            "type": 3,
+            "api": "csp_WexAiWenCaiGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+},
+{
             "key": "WexHanXiaoQuan",
             "name": "💥韩剧┃秒播💥",
             "type": 3,
@@ -105,6 +132,15 @@
             "name": "💥独播┃秒播💥",
             "type": 3,
             "api": "csp_WexAiDuBoKuGuard",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+},
+{
+            "key": "WexAiPingGuo",
+            "name": "💥苹果┃秒播💥",
+            "type": 3,
+            "api": "csp_WexAiPingGuoGuard",
             "searchable": 1,
             "quickSearch": 1,
             "changeable": 0
@@ -125,6 +161,15 @@
             "api": "csp_WexAiBoBoGuard",
             "searchable": 1,
             "quickSearch": 1,
+            "changeable": 0
+        },
+        {  
+            "key": "ManJuAiHongGuo",
+            "name": "🍉漫短┃小红🍉",
+            "type": 3,
+            "类型": "短剧",
+            "api": "csp_ManJuAiHongGuoGuard",
+            "searchable": 1,
             "changeable": 0
         },
         {
