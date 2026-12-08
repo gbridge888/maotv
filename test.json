@@ -163,12 +163,30 @@
             "quickSearch": 1,
             "changeable": 0
         },
-        {  
-            "key": "ManJuAiHongGuo",
-            "name": "🍉漫短┃小红🍉",
+        {
+            "key": "DuanJuAiHaoKan",
+            "name": "🍉短剧┃好看🍉",
             "type": 3,
             "类型": "短剧",
-            "api": "csp_ManJuAiHongGuoGuard",
+            "api": "csp_DuanJuAiHaoKanGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "DuanJuAiQiMiao",
+            "name": "🍉短剧┃小猫🍉",
+            "type": 3,
+            "类型": "短剧",
+            "api": "csp_DuanJuAiQiMiaoGuard",
+            "searchable": 1,
+            "changeable": 0
+        },
+        {
+            "key": "DuanJuAiXingYa",
+            "name": "🍉短剧┃星星🍉",
+            "type": 3,
+            "类型": "短剧",
+            "api": "csp_DuanJuAiXingYaGuard",
             "searchable": 1,
             "changeable": 0
         },
